@@ -1,56 +1,81 @@
-<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.fa.md">فارسی</a></p>
-<img src="assets/identity.svg" width="100%" alt="Hamidreza Qeisary — Technical Founder &amp; Software Engineer">
+<div align="center">
 
-## Precision in every detail.
+[English](README.md) · [فارسی](README.fa.md)
 
-Founder of Farada. Building digital products with precision, maintainable architecture and thoughtful user experiences.
+<a href="#profile"><img src="assets/identity.svg" width="100%" alt="HWMID — Persian Signature"></a>
 
-[hwmid.ir](https://hwmid.ir) · [farada.ir](https://farada.ir) · [faradadivan.ir](https://faradadivan.ir)
+<a id="profile"></a>
 
-## Technical ecosystem
+Founder of Farada — where software engineering, design and Persian heritage meet.
 
-<img src="assets/ecosystem.svg" width="100%" alt="Engineering ecosystem">
+[HWMID](https://hwmid.ir) · [Farada](https://farada.ir) · [Farada Divan](https://faradadivan.ir)
 
-**Backend & data**
+</div>
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,mysql&amp;theme=dark" height="44" alt="cs,dotnet,mysql">
+## 01 / Technical DNA
 
-ASP.NET Core · MVC · EF Core · LINQ · REST API · SQL · SQL Server
+<div align="left">
 
-**Frontend & 3D**
+**.NET Engineering**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,threejs&amp;theme=dark" height="44" alt="react,nextjs,ts,js,html,css,tailwind,vite,threejs">
+<a href="#profile"><img src="https://skillicons.dev/icons?i=cs,dotnet,mysql&amp;theme=dark" height="44" alt="cs,dotnet,mysql"></a>
 
-React Three Fiber · 3D Web Development
+C# · ASP.NET Core · MVC · EF Core · LINQ · REST API · SQL · SQL Server · MySQL
 
-**Desktop, mobile & gaming**
+</div>
 
-<img src="https://skillicons.dev/icons?i=lua,androidstudio,windows&amp;theme=dark" height="44" alt="lua,androidstudio,windows">
+<div align="left">
 
-WPF · .NET MAUI · Android · Windows · MTA:SA Scripting
+**Interactive Web**
 
-**Infrastructure & tools**
+<a href="#profile"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,threejs&amp;theme=dark" height="44" alt="react,nextjs,ts,js,html,css,tailwind,vite,threejs"></a>
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,powershell&amp;theme=dark" height="44" alt="git,github,docker,powershell">
+React · Next.js · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind · Vite · Three.js · R3F
 
-IIS · Windows Server · DevOps · CI/CD
+</div>
 
-## Engineering capabilities
+<div align="left">
 
-<img src="assets/architecture.svg" width="100%" alt="Clean architecture principles">
+**Multiplatform & Gaming**
 
-Full-Stack · Backend · Frontend · Software Development · Web Applications · Software Architecture · Clean Architecture · SOLID · Database Design · CMS
+<a href="#profile"><img src="https://skillicons.dev/icons?i=lua,androidstudio,windows&amp;theme=dark" height="44" alt="lua,androidstudio,windows"></a>
 
-UI/UX · Responsive Web Design · Web Security · CSP · Trusted Types · Performance Optimization · SEO · AEO · GEO · AI-Assisted Development
+WPF · .NET MAUI · Android · Windows · Lua · MTA:SA
 
-Explore the complete range of expertise and services at [Farada](https://farada.ir).
+</div>
 
-## Selected projects
+<div align="left">
+
+**Infrastructure**
+
+<a href="#profile"><img src="https://skillicons.dev/icons?i=git,github,docker,powershell&amp;theme=dark" height="44" alt="git,github,docker,powershell"></a>
+
+Git · GitHub · IIS · Windows Server · Docker · DevOps · CI/CD
+
+</div>
+
+## 02 / Engineering principles
+
+Software Architecture · Full-Stack · Backend · Frontend · Software Development · Web Applications · Database Design · CMS
+
+Clean Architecture · SOLID · Web Security · Performance Optimization · UI/UX · Responsive Design
+
+CSP · Trusted Types · SEO · AEO · GEO · AI-Assisted Development · 3D Web Development
+
+[Explore all expertise and services at Farada](https://farada.ir)
+
+## 03 / Selected work
 
 <a href="https://farada.ir"><img src="assets/farada.svg" width="100%" alt="Farada"></a>
 <a href="https://faradadivan.ir"><img src="assets/divan.svg" width="100%" alt="Farada Divan"></a>
 <a href="https://hwmid.ir"><img src="assets/hwmid.svg" width="100%" alt="HWMID"></a>
 
-## GitHub activity
+## 04 / GitHub activity
 
-<img src="assets/activity.svg" width="100%" alt="GitHub activity and contribution calendar">
+<a href="#profile"><img src="assets/activity.svg" width="100%" alt="GitHub activity"></a>
+
+<div align="center">
+
+Engineered with precision. Rooted in culture.
+
+</div>
