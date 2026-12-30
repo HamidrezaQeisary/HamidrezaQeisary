@@ -1,249 +1,54 @@
-<!-- ===================================================== -->
-<!--                       BANNER                           -->
-<!-- ===================================================== -->
+<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.fa.md">فارسی</a></p>
+<img src="assets/identity.svg" width="100%" alt="Hamidreza Qeisary — Technical Founder &amp; Software Engineer">
 
-<p align="center">
-  <img src="./assets /Banner.png" width="100%" alt="Hamid Qeisary Banner">
-</p>
+## Precision in every detail.
 
-<p align="center">
-  <a href="./README.md">
-    <img src="https://img.shields.io/badge/🇺🇸%20English-111111?style=for-the-badge">
-  </a>
-  &nbsp;
-  <a href="./README.fa.md">
-    <img src="https://img.shields.io/badge/🇮🇷%20Persian-D9F116?style=for-the-badge&logoColor=black">
-  </a>
-</p>
+Founder of Farada. Building digital products with precision, maintainable architecture and thoughtful user experiences.
 
----
+[hwmid.ir](https://hwmid.ir) · [farada.ir](https://farada.ir) · [faradadivan.ir](https://faradadivan.ir)
 
-# Hi, I'm Hamid 👋
+## Technical ecosystem
 
-### Software Engineer • .NET Developer • Founder of Farada
+**Backend & data**
 
-I build modern software solutions across **Web**, **Desktop**, **Mobile**, and **Backend** platforms using the Microsoft .NET ecosystem.
+<img src="https://skillicons.dev/icons?i=cs,dotnet,mysql&amp;theme=dark" height="40" alt="cs,dotnet,mysql">
 
-Passionate about creating scalable architectures, clean code, and user-focused digital experiences.
+ASP.NET Core · MVC · EF Core · LINQ · REST API · SQL · SQL Server
 
----
+**Frontend & 3D**
 
-## About Me
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,threejs&amp;theme=dark" height="40" alt="react,nextjs,ts,js,html,css,tailwind,vite,threejs">
 
-```csharp
-public class HamidQeisary
-{
-    public string Name => "Hamid Qeisary";
+React Three Fiber · 3D Web Development
 
-    public string Role => "Software Engineer";
+**Desktop, mobile & gaming**
 
-    public string Company => "Farada";
+<img src="https://skillicons.dev/icons?i=lua,androidstudio,windows&amp;theme=dark" height="40" alt="lua,androidstudio,windows">
 
-    public string Focus =>
-        "Building modern software with .NET technologies.";
+WPF · .NET MAUI · Android · Windows · MTA:SA Scripting
 
-    public string[] Building =>
-    [
-        "Web Applications",
-        "Desktop Applications",
-        "Mobile Applications",
-        "REST APIs",
-        "Business Software"
-    ];
+**Infrastructure & tools**
 
-    public string[] Interests =>
-    [
-        "Software Architecture",
-        "Clean Code",
-        "Performance",
-        "UI/UX",
-        "Open Source"
-    ];
-}
-```
+<img src="https://skillicons.dev/icons?i=git,github,docker,powershell&amp;theme=dark" height="40" alt="git,github,docker,powershell">
 
----
+IIS · Windows Server · DevOps · CI/CD
 
-<div align="center">
+## Engineering capabilities
 
-> **Turning ideas into reliable software.**
+Full-Stack · Backend · Frontend · Software Development · Web Applications · Software Architecture · Clean Architecture · SOLID · Database Design · CMS
 
-</div>
+UI/UX · Responsive Web Design · Web Security · CSP · Trusted Types · Performance Optimization · SEO · AEO · GEO · AI-Assisted Development
 
----
+Explore the complete range of expertise and services at [Farada](https://farada.ir).
 
-<!-- ===================================================== -->
-<!--                  TECHNOLOGY STACK                     -->
-<!-- ===================================================== -->
+## Selected projects
 
-# Technology Stack
+| Project | Focus |
+| --- | --- |
+| [Farada](https://farada.ir) | Software & digital services |
+| [Farada Divan](https://faradadivan.ir) | Interactive Persian cultural experience |
+| [HWMID](https://hwmid.ir) | Personal digital identity |
 
-<table>
-<tr>
+## GitHub activity
 
-<td valign="top" width="20%">
-
-### 💻 Languages
-
-- C#
-- JavaScript
-- TypeScript
-- SQL
-
-</td>
-
-<td valign="top" width="20%">
-
-### ⚙ Backend
-
-- .NET
-- ASP.NET Core
-- ASP.NET MVC
-- Minimal API
-- RESTful API
-- SignalR
-- JWT Authentication
-- Identity
-
-</td>
-
-<td valign="top" width="20%">
-
-### 🗄 Database
-
-- SQL Server
-- MySQL
-- Entity Framework Core
-- LINQ
-
-</td>
-
-<td valign="top" width="20%">
-
-### 🎨 Frontend
-
-- React
-- Next.js
-- HTML5
-- CSS3
-- Tailwind CSS
-
-</td>
-
-</tr>
-</table>
-
-<table>
-<tr>
-
-<td valign="top" width="20%">
-
-### 🛠 Development
-
-- Visual Studio
-- Visual Studio Code
-- Git
-- GitHub
-- Docker
-- Postman
-
-</td>
-
-<td valign="top" width="20%">
-
-### 🧩 Architecture
-
-- Clean Architecture
-- SOLID Principles
-- Design Patterns
-- Dependency Injection
-- Repository Pattern
-- Unit of Work
-
-</td>
-
-<td valign="top" width="20%">
-
-### ☁ Environment
-
-- Windows
-- Linux
-- IIS
-- Kestrel
-- Docker
-- Nginx
-
-</td>
-
-</tr>
-</table>
-
----
-
-## What I Build
-
-- 🌐 Modern Web Applications
-- 🖥 Desktop Software
-- 📱 Mobile Applications
-- ⚙ RESTful APIs
-- 🏢 Enterprise Solutions
-- 📊 Admin Dashboards
-- 🔄 Business Automation Systems
-- ☁ Scalable Backend Services
-
----
-
-<!-- ===================================================== -->
-<!--               CONNECT WITH ME                         -->
-<!-- ===================================================== -->
-
-# Connect With Me
-
-<p align="center">
-
-<a href="https://hwmid.ir">
-<img src="https://img.shields.io/badge/🌐%20Website-hwmid.ir-111111?style=for-the-badge">
-</a>
--
-<a href="https://github.com/HamidrezaQeisary">
-<img src="https://img.shields.io/badge/🐙%20GitHub-HamidrezaQeisary-111111?style=for-the-badge">
-</a>
--
-<a href="https://t.me/hwmidaam">
-<img src="https://img.shields.io/badge/Telegram-@hwmidaam-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
-</a>
-
-</p>
-
----
-
-# Currently
-
-- 🚀 Building **Farada**
-- 💻 Developing modern software with **.NET**
-- 🌱 Learning Cloud & DevOps technologies
-- 📦 Preparing open-source projects
-- 🎯 Focused on scalable software architecture
-
----
-
-# Let's Build Something Great
-
-If you have an idea, a project, or an opportunity to collaborate, I'd be happy to connect.
-
----
-
-<p align="center">
-
-### Thanks for visiting my profile ❤️
-
-**HamidReza Qeisary**  
-Software Engineer • Founder of Farada
-
-</p>
-
-<div align="center">
-
-If you enjoy my work, consider ⭐ starring a repository or following my journey.
-
-</div>
+<img src="assets/activity.svg" width="100%" alt="GitHub activity and contribution calendar">
