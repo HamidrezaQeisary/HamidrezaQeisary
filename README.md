@@ -6,7 +6,7 @@
 
 <a id="profile"></a>
 
-Founder of Farada — where software engineering, design and Persian heritage meet.
+Founder of Farada. I build web applications, multiplatform software and interactive 3D experiences, with an emphasis on maintainable architecture, security and thoughtful interfaces.
 
 [HWMID](https://hwmid.ir) · [Farada](https://farada.ir) · [Farada Divan](https://faradadivan.ir)
 
@@ -54,21 +54,30 @@ Git · GitHub · IIS · Windows Server · Docker · DevOps · CI/CD
 
 </div>
 
-## 02 / Engineering principles
+## 02 / Engineering practice
 
-Software Architecture · Full-Stack · Backend · Frontend · Software Development · Web Applications · Database Design · CMS
+| Discipline | Focus |
+| :--- | :--- |
+| Architecture & development | Clean Architecture, SOLID, full-stack, backend, frontend, REST APIs, database design, CMS |
+| Quality & security | Web security, CSP, Trusted Types, performance optimization |
+| Design & discovery | UI/UX, responsive web design, SEO, AEO, GEO |
+| Interactive experiences | 3D web development, AI-assisted development |
 
-Clean Architecture · SOLID · Web Security · Performance Optimization · UI/UX · Responsive Design
-
-CSP · Trusted Types · SEO · AEO · GEO · AI-Assisted Development · 3D Web Development
-
-[Explore all expertise and services at Farada](https://farada.ir)
+[Explore the complete range of expertise and services at Farada](https://farada.ir)
 
 ## 03 / Selected work
 
 <a href="https://farada.ir"><img src="assets/farada.svg" width="100%" alt="Farada"></a>
+
+Software development and digital services, including web application architecture and content management systems.
+
 <a href="https://faradadivan.ir"><img src="assets/divan.svg" width="100%" alt="Farada Divan"></a>
+
+An interactive Persian literary experience with a 3D book, page turning and audio. Built with .NET, React and Three.js.
+
 <a href="https://hwmid.ir"><img src="assets/hwmid.svg" width="100%" alt="HWMID"></a>
+
+A personal digital identity inspired by the Windows 11 desktop experience.
 
 ## 04 / GitHub activity
 
