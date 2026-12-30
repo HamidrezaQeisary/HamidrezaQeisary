@@ -1,267 +1,54 @@
-<!-- ===================================================== -->
-<!--                       بنر                              -->
-<!-- ===================================================== -->
+<p align="center"><a href="README.md">English</a> &nbsp; / &nbsp; <a href="README.fa.md">فارسی</a></p>
+<img src="assets/identity.svg" width="100%" alt="Hamidreza Qeisary — Technical Founder &amp; Software Engineer">
 
-<p align="center">
-  <img src="./assets /Banner-Fa.png" width="100%" alt="بنر حمید قیصری">
-</p>
+## حمیدرضا قیصری
 
-<p align="center">
-  <a href="./README.md">
-    <img src="https://img.shields.io/badge/🇺🇸%20English-111111?style=for-the-badge">
-  </a>
-  &nbsp;
-  <a href="./README.fa.md">
-    <img src="https://img.shields.io/badge/🇮🇷%20Persian-D9F116?style=for-the-badge&logoColor=black">
-  </a>
-</p>
+بنیان‌گذار فرادا و مهندس نرم‌افزار؛ توسعه محصولات دیجیتال با تمرکز بر دقت، معماری قابل نگهداری و تجربه کاربری.
 
----
+[hwmid.ir](https://hwmid.ir) · [farada.ir](https://farada.ir) · [faradadivan.ir](https://faradadivan.ir)
 
-# سلام، من حمید هستم 👋
+## استک فنی
 
-### مهندس نرم‌افزار • توسعه‌دهنده دات‌نت • بنیان‌گذار فرادا
+**بک‌اند و داده**
 
-من نرم‌افزارهای مدرن را برای **وب، دسکتاپ، موبایل و بک‌اند** با استفاده از اکوسیستم Microsoft .NET طراحی و توسعه می‌دهم.
+<img src="https://skillicons.dev/icons?i=cs,dotnet,mysql&amp;theme=dark" height="40" alt="cs,dotnet,mysql">
 
-تمرکز من بر توسعه نرم‌افزارهای مقیاس‌پذیر، معماری تمیز، کدنویسی استاندارد و خلق تجربه‌های کاربری باکیفیت است.
+ASP.NET Core · MVC · EF Core · LINQ · REST API · SQL · SQL Server
 
----
+**فرانت‌اند و سه‌بعدی**
 
-## درباره من
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,threejs&amp;theme=dark" height="40" alt="react,nextjs,ts,js,html,css,tailwind,vite,threejs">
 
-```csharp
-public class HamidQeisary
-{
-    public string Name => "حمید قیصری";
+React Three Fiber · 3D Web Development
 
-    public string Role => "مهندس نرم‌افزار";
+**دسکتاپ، موبایل و بازی**
 
-    public string Company => "فرادا";
+<img src="https://skillicons.dev/icons?i=lua,androidstudio,windows&amp;theme=dark" height="40" alt="lua,androidstudio,windows">
 
-    public string Focus =>
-        "توسعه نرم‌افزارهای مدرن با فناوری‌های دات‌نت";
+WPF · .NET MAUI · Android · Windows · MTA:SA Scripting
 
-    public string[] Building =>
-    [
-        "توسعه وب",
-        "توسعه دسکتاپ",
-        "توسعه موبایل",
-        "طراحی REST API",
-        "نرم‌افزارهای سازمانی"
-    ];
+**زیرساخت و ابزارها**
 
-    public string[] Interests =>
-    [
-        "معماری نرم‌افزار",
-        "کدنویسی تمیز",
-        "بهینه‌سازی",
-        "تجربه کاربری",
-        "متن‌باز"
-    ];
-}
-```
+<img src="https://skillicons.dev/icons?i=git,github,docker,powershell&amp;theme=dark" height="40" alt="git,github,docker,powershell">
 
----
+IIS · Windows Server · DevOps · CI/CD
 
-<div align="center">
+## تخصص‌ها
 
-> **تبدیل ایده‌ها به نرم‌افزارهای قابل اعتماد.**
+Full-Stack · Backend · Frontend · Software Development · Web Applications · Software Architecture · Clean Architecture · SOLID · Database Design · CMS
 
-</div>
+UI/UX · Responsive Web Design · Web Security · CSP · Trusted Types · Performance Optimization · SEO · AEO · GEO · AI-Assisted Development
 
----
+برای مشاهده فهرست کامل تخصص‌ها و خدمات، به [فرادا](https://farada.ir) مراجعه کنید.
 
-<!-- ===================================================== -->
-<!--                 پشته فناوری                           -->
-<!-- ===================================================== -->
+## پروژه‌های منتخب
 
-# فناوری‌ها و ابزارها
+| پروژه | معرفی |
+| --- | --- |
+| [Farada](https://farada.ir) | خدمات نرم‌افزاری و دیجیتال |
+| [Farada Divan](https://faradadivan.ir) | تجربه تعاملی ادبیات فارسی |
+| [HWMID](https://hwmid.ir) | هویت دیجیتال شخصی |
 
-<table>
-<tr>
+## فعالیت گیت‌هاب
 
-<td valign="top" width="20%">
-
-### 💻 زبان‌های برنامه‌نویسی
-
-- C#
-- JavaScript
-- TypeScript
-- SQL
-
-</td>
-
-<td valign="top" width="20%">
-
-### ⚙ بک‌اند
-
-- .NET
-- ASP.NET Core
-- ASP.NET MVC
-- Minimal API
-- RESTful API
-- SignalR
-- JWT Authentication
-- ASP.NET Identity
-
-</td>
-
-<td valign="top" width="20%">
-
-### 🗄 پایگاه داده
-
-- Microsoft SQL Server
-- MySQL
-- Entity Framework Core
-- LINQ
-
-</td>
-
-<td valign="top" width="20%">
-
-### 🎨 فرانت‌اند
-
-- React
-- Next.js
-- HTML5
-- CSS3
-- Tailwind CSS
-
-</td>
-
-</tr>
-</table>
-
-<table>
-<tr>
-
-<td valign="top" width="20%">
-
-### 🛠 ابزارهای توسعه
-
-- Visual Studio
-- Visual Studio Code
-- Git
-- GitHub
-- Docker
-- Postman
-
-</td>
-
-<td valign="top" width="20%">
-
-### 🧩 معماری نرم‌افزار
-
-- Clean Architecture
-- SOLID Principles
-- Design Patterns
-- Dependency Injection
-- Repository Pattern
-- Unit of Work
-
-</td>
-
-<td valign="top" width="20%">
-
-### ☁ محیط اجرا
-
-- Windows
-- Linux
-- IIS
-- Kestrel
-- Docker
-- Nginx
-
-</td>
-
-</tr>
-</table>
-
----
-
-## حوزه‌های فعالیت
-
-- 🌐 توسعه نرم‌افزارهای تحت وب
-- 🖥 توسعه نرم‌افزارهای دسکتاپ
-- 📱 توسعه اپلیکیشن‌های موبایل
-- ⚙ طراحی و توسعه RESTful API
-- 🏢 توسعه نرم‌افزارهای سازمانی
-- 📊 پنل‌های مدیریتی و داشبوردها
-- 🔄 سیستم‌های اتوماسیون کسب‌وکار
-- ☁ سرویس‌ها و زیرساخت‌های مقیاس‌پذیر
-
----
-
-<!-- ===================================================== -->
-<!--                    ارتباط با من                       -->
-<!-- ===================================================== -->
-
-# ارتباط با من
-
-<p align="center">
-
-<a href="https://hwmid.ir">
-<img src="https://img.shields.io/badge/🌐%20Website-hwmid.ir-111111?style=for-the-badge">
-</a>
--
-<a href="https://github.com/HamidrezaQeisary">
-<img src="https://img.shields.io/badge/🐙%20GitHub-HamidrezaQeisary-111111?style=for-the-badge">
-</a>
--
-<a href="https://t.me/hwmidaam">
-<img src="https://img.shields.io/badge/Telegram-@hwmidaam-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
-</a>
-
-</p>
-
----
-
-## در حال حاضر
-
-- 🚀 توسعه برند **فرادا**
-- 💻 توسعه نرم‌افزارهای مدرن با **.NET**
-- 🌱 یادگیری فناوری‌های **Cloud** و **DevOps**
-- 📦 آماده‌سازی پروژه‌های متن‌باز
-- 🎯 تمرکز بر معماری نرم‌افزار و توسعه سیستم‌های مقیاس‌پذیر
-
----
-
-## همکاری
-
-اگر برای توسعه نرم‌افزار، طراحی یک محصول دیجیتال یا همکاری روی یک پروژه ایده‌ای دارید، خوشحال می‌شوم با هم در ارتباط باشیم.
-
----
-
-<!-- ===================================================== -->
-<!--                      FOOTER                            -->
-<!-- ===================================================== -->
-
-<br>
-
-<div align="center">
- از اینکه از پروفایل من بازدید کردید، سپاسگزارم ❤️
-  <br>
-اگر پروژه‌ها و فعالیت‌هایم برایتان جالب بود، خوشحال می‌شوم ریپازیتوری‌ها را ⭐ کنید یا من را دنبال کنید.
-
-</div>
-
-<br>
-
-<p align="center">
-
-<strong>حمیدرضا قیصری</strong><br>
-
-مهندس نرم‌افزار • توسعه‌دهنده .NET • بنیان‌گذار <strong>فرادا</strong>
-
-</p>
-
-<p align="center">
-
-<sub>
-
-© 2026 Hamidreza Qeisary • Made with ❤️ in Iran
-
-</sub>
-
-</p>
+<img src="assets/activity.svg" width="100%" alt="GitHub activity and contribution calendar">
