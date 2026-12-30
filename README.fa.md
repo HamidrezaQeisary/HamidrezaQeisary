@@ -6,15 +6,15 @@
 
 <a id="profile"></a>
 
-بنیان‌گذار فرادا؛ تلفیق مهندسی نرم‌افزار، طراحی و اصالت ایرانی.
+بنیان‌گذار فرادا؛ توسعه سیستم‌های تحت وب، نرم‌افزارهای چندسکویی و تجربه‌های تعاملی سه‌بعدی با تمرکز بر معماری، امنیت و کیفیت تجربه کاربری.
 
 [HWMID](https://hwmid.ir) · [Farada](https://farada.ir) · [Farada Divan](https://faradadivan.ir)
 
 </div>
 
-## هویت فنی
+## ۰۱ — هویت فنی
 
-<div align="right">
+<div dir="rtl" align="right">
 
 **مهندسی دات‌نت**
 
@@ -24,7 +24,7 @@ C# · ASP.NET Core · MVC · EF Core · LINQ · REST API · SQL · SQL Server ·
 
 </div>
 
-<div align="right">
+<div dir="rtl" align="right">
 
 **وب تعاملی**
 
@@ -34,7 +34,7 @@ React · Next.js · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind · Vit
 
 </div>
 
-<div align="right">
+<div dir="rtl" align="right">
 
 **چندسکویی و بازی**
 
@@ -44,7 +44,7 @@ WPF · .NET MAUI · Android · Windows · Lua · MTA:SA
 
 </div>
 
-<div align="right">
+<div dir="rtl" align="right">
 
 **زیرساخت**
 
@@ -54,25 +54,35 @@ Git · GitHub · IIS · Windows Server · Docker · DevOps · CI/CD
 
 </div>
 
-## اصول و تخصص‌های مهندسی
+## ۰۲ — رویکرد مهندسی
 
-معماری نرم‌افزار، توسعه فول‌استک، طراحی پایگاه داده، سیستم‌های مدیریت محتوا و توسعه نرم‌افزارهای تحت وب.
+<div dir="rtl" align="right">
 
-معماری تمیز، امنیت وب، بهینه‌سازی عملکرد، طراحی رابط و تجربه کاربری و توسعه واکنش‌گرا.
+**معماری و توسعه:** Clean Architecture، SOLID، Full-Stack، Backend، Frontend، REST API، طراحی پایگاه داده و CMS.
 
-CSP · Trusted Types · SEO · AEO · GEO · AI-Assisted Development · 3D Web Development
+**کیفیت و امنیت:** Web Security، CSP، Trusted Types، Performance Optimization.
+
+**طراحی و دسترسی:** UI/UX، Responsive Web Design، SEO، AEO، GEO.
+
+**تجربه‌های تعاملی:** 3D Web Development، AI-Assisted Development.
 
 [فهرست کامل تخصص‌ها و خدمات در فرادا](https://farada.ir)
 
-## محصولات منتخب
+</div>
 
-[فرادا — خدمات نرم‌افزاری و دیجیتال](https://farada.ir)
+## ۰۳ — محصولات منتخب
 
-[دیوان فرادا — تجربه تعاملی ادبیات فارسی](https://faradadivan.ir)
+<div dir="rtl" align="right">
 
-[هویت دیجیتال شخصی](https://hwmid.ir)
+**[فرادا](https://farada.ir)** — توسعه نرم‌افزار و خدمات دیجیتال؛ معماری برنامه‌های تحت وب و سیستم‌های مدیریت محتوا.
 
-## فعالیت گیت‌هاب
+**[دیوان فرادا](https://faradadivan.ir)** — تجربه دیجیتال ادبیات فارسی با کتاب سه‌بعدی تعاملی، ورق‌زدن و صدا؛ .NET، React و Three.js.
+
+**[HWMID](https://hwmid.ir)** — هویت دیجیتال شخصی با الهام از رابط ویندوز ۱۱.
+
+</div>
+
+## ۰۴ — فعالیت گیت‌هاب
 
 <a href="#profile"><img src="assets/activity.svg" width="100%" alt="GitHub activity"></a>
 
