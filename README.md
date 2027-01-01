@@ -14,6 +14,8 @@ Founder of Farada. I build web applications, multiplatform software and interact
 
 ## 01 / Technical DNA
 
+<a href="#profile"><img src="assets/dna.svg" width="100%" alt="dna"></a>
+
 <div align="left">
 
 **.NET Engineering**
@@ -56,6 +58,8 @@ Git · GitHub · IIS · Windows Server · Docker · DevOps · CI/CD
 
 ## 02 / Engineering practice
 
+<a href="#profile"><img src="assets/practice.svg" width="100%" alt="practice"></a>
+
 | Discipline | Focus |
 | :--- | :--- |
 | Architecture & development | Clean Architecture, SOLID, full-stack, backend, frontend, REST APIs, database design, CMS |
@@ -66,6 +70,8 @@ Git · GitHub · IIS · Windows Server · Docker · DevOps · CI/CD
 [Explore the complete range of expertise and services at Farada](https://farada.ir)
 
 ## 03 / Selected work
+
+<a href="#profile"><img src="assets/work.svg" width="100%" alt="work"></a>
 
 <a href="https://farada.ir"><img src="assets/farada.svg" width="100%" alt="Farada"></a>
 
@@ -88,3 +94,5 @@ A personal digital identity inspired by the Windows 11 desktop experience.
 Engineered with precision. Rooted in culture.
 
 </div>
+
+<a href="#profile"><img src="assets/closing.svg" width="100%" alt="closing"></a>

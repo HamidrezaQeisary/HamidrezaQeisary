@@ -14,6 +14,8 @@
 
 ## ۰۱ — هویت فنی
 
+<a href="#profile"><img src="assets/dna-fa.svg" width="100%" alt="dna"></a>
+
 <div dir="rtl" align="right">
 
 **مهندسی دات‌نت**
@@ -56,6 +58,8 @@ Git · GitHub · IIS · Windows Server · Docker · DevOps · CI/CD
 
 ## ۰۲ — رویکرد مهندسی
 
+<a href="#profile"><img src="assets/practice-fa.svg" width="100%" alt="practice"></a>
+
 <div dir="rtl" align="right">
 
 **معماری و توسعه:** Clean Architecture، SOLID، Full-Stack، Backend، Frontend، REST API، طراحی پایگاه داده و CMS.
@@ -72,11 +76,19 @@ Git · GitHub · IIS · Windows Server · Docker · DevOps · CI/CD
 
 ## ۰۳ — محصولات منتخب
 
+<a href="#profile"><img src="assets/work-fa.svg" width="100%" alt="work"></a>
+
 <div dir="rtl" align="right">
+
+<a href="https://farada.ir"><img src="assets/farada.svg" width="100%" alt="فرادا"></a>
 
 **[فرادا](https://farada.ir)** — توسعه نرم‌افزار و خدمات دیجیتال؛ معماری برنامه‌های تحت وب و سیستم‌های مدیریت محتوا.
 
+<a href="https://faradadivan.ir"><img src="assets/divan.svg" width="100%" alt="دیوان فرادا"></a>
+
 **[دیوان فرادا](https://faradadivan.ir)** — تجربه دیجیتال ادبیات فارسی با کتاب سه‌بعدی تعاملی، ورق‌زدن و صدا؛ .NET، React و Three.js.
+
+<a href="https://hwmid.ir"><img src="assets/hwmid.svg" width="100%" alt="HWMID"></a>
 
 **[HWMID](https://hwmid.ir)** — هویت دیجیتال شخصی با الهام از رابط ویندوز ۱۱.
 
@@ -91,3 +103,5 @@ Git · GitHub · IIS · Windows Server · Docker · DevOps · CI/CD
 مهندسی با دقت، خلق با اصالت.
 
 </div>
+
+<a href="#profile"><img src="assets/closing-fa.svg" width="100%" alt="closing"></a>
