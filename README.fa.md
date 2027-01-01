@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="README.md"><img alt="English" src="https://img.shields.io/badge/EN%20%C2%B7%20English-182633?style=for-the-badge&amp;labelColor=182633"></a> <a href="README.fa.md"><img alt="فارسی (فعال)" src="https://img.shields.io/badge/FA%20%C2%B7%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-D9F116?style=for-the-badge&amp;labelColor=182633"></a>
+<a href="README.md"><img src="assets/lang-en.svg" width="124" alt="English"></a> <a href="README.fa.md"><img src="assets/lang-fa-active.svg" width="124" alt="فارسی"></a>
 
 <a href="#profile"><img src="assets/identity-fa.svg" width="100%" alt="HWMID — Persian Signature"></a>
 
