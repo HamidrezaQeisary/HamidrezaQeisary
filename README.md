@@ -2,7 +2,7 @@
 
 <a href="README.md"><img src="assets/lang-en-active.svg" width="124" alt="English"></a> <a href="README.fa.md"><img src="assets/lang-fa.svg" width="124" alt="فارسی"></a>
 
-<a href="#profile"><img src="assets/identity.svg" width="100%" alt="HWMID — Persian Signature"></a>
+<a href="#profile"><img src="assets/identity.svg?v=33a7ea3" width="100%" alt="HWMID — Persian Signature"></a>
 
 <a id="profile"></a>
 
